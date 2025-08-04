@@ -21,3 +21,4 @@ print(df)
 
 #%%
 
+df.drop_duplicates(subset=['categorical1','categorical2'], keep='first', inplace=True)
